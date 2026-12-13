@@ -1,25 +1,34 @@
-# PennyTrack - Personal Expense Tracker
+# Block Runner: Minecraft Edition
 
 ## Project Overview
-PennyTrack is a personal expense tracker designed to help users manage their daily income and expenses.
+Block Runner is a Minecraft-inspired browser game where players control Steve and help him avoid incoming Zombies and Creepers.
 
 ## Technologies Used
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 
 ## Features
-- Add income and expenses
-- View total balance
-- Track transactions
-- Delete transactions
-- Responsive design
+- Minecraft-inspired visual design
+- Steve character
+- Zombie and Creeper obstacles
+- Jump controls using the Spacebar or Arrow Up key
+- Score tracking
+- Increasing game speed
+- Responsive design for desktop, tablet and mobile
 
-## Project Structure
-- index.html
-- style.css
-- script.js
-- README.md
+## How to Play
+1. Open the game in your browser.
+2. Press Spacebar to start.
+3. Press Spacebar or Arrow Up to jump.
+4. Avoid Zombies and Creepers.
+5. Try to achieve the highest score!
+
+## Project Files
+- `index.html`: Game structure
+- `style.css`: Design and responsive layout
+- `script.js`: Game logic and interactions
+- `assets/`: Project resources
 
 ## Author
-Fatima
+Web Development Internship Final Project
