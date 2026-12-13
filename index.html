@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block Runner | Minecraft Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>BLOCK RUNNER</h1>
+            <p class="subtitle">A Minecraft Adventure</p>
+        </header>
+
+        <section class="game-area" id="game-area">
+
+            <div class="cloud cloud-one"></div>
+            <div class="cloud cloud-two"></div>
+
+            <div class="game-info">
+                <span>PLAYER: STEVE</span>
+                <span>SCORE: <span id="score">00000</span></span>
+            </div>
+
+            <div class="game-message" id="game-message">
+                <h2>STEVE'S ADVENTURE</h2>
+                <p>Ready to explore?</p>
+            </div>
+
+            <!-- Steve Character -->
+            <div class="dino" id="dino">
+                <div class="steve">
+
+                    <div class="steve-head">
+                        <div class="hair"></div>
+                        <div class="eyes"></div>
+                        <div class="beard"></div>
+                    </div>
+
+                    <div class="steve-body"></div>
+
+                    <div class="steve-arm left"></div>
+                    <div class="steve-arm right"></div>
+
+                    <div class="steve-leg left"></div>
+                    <div class="steve-leg right"></div>
+
+                </div>
+            </div>
+
+            <div class="ground" id="ground">
+                <div class="grass-layer"></div>
+                <div class="dirt-layer"></div>
+            </div>
+
+        </section>
+
+        <button id="start-btn">START GAME</button>
+
+        <div class="instructions">
+            <p>Press SPACE or ↑ to jump</p>
+            <p>Avoid obstacles and beat your high score!</p>
+        </div>
+
+        <footer>
+            <p>BLOCK RUNNER | MINECRAFT EDITION</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,490 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: #8bc9ed;
+    color: #263b28;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 950px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 42px;
+    color: #315b2c;
+    text-shadow: 3px 3px #c5df91;
+    letter-spacing: 4px;
+}
+
+.subtitle {
+    margin-top: 8px;
+    font-size: 15px;
+    color: #365a42;
+}
+
+/* GAME AREA */
+
+.game-area {
+    width: 100%;
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        to bottom,
+        #80c9f0 0%,
+        #b5e3f7 75%,
+        #d5edb0 100%
+    );
+    border: 6px solid #795333;
+    box-shadow: 0 8px 0 #4c3826;
+}
+
+/* CLOUDS */
+
+.cloud {
+    position: absolute;
+    width: 75px;
+    height: 22px;
+    background: #ffffff;
+    opacity: 0.9;
+}
+
+.cloud::before {
+    content: "";
+    position: absolute;
+    width: 35px;
+    height: 25px;
+    background: white;
+    top: -13px;
+    left: 15px;
+}
+
+.cloud::after {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 20px;
+    background: white;
+    top: -8px;
+    right: 8px;
+}
+
+.cloud-one {
+    top: 75px;
+    left: 15%;
+}
+
+.cloud-two {
+    top: 125px;
+    right: 15%;
+    transform: scale(0.8);
+}
+
+/* SCORE */
+
+.game-info {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    font-weight: bold;
+    color: #294d2b;
+    z-index: 10;
+}
+
+/* GAME MESSAGE */
+
+.game-message {
+    position: absolute;
+    top: 38%;
+    width: 100%;
+    text-align: center;
+    z-index: 8;
+    color: #315b2c;
+}
+
+.game-message h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.game-message p {
+    font-size: 14px;
+}
+
+/* STEVE CHARACTER */
+
+.dino {
+    position: absolute;
+    bottom: 48px;
+    left: 60px;
+    width: 55px;
+    height: 75px;
+    z-index: 5;
+}
+
+.steve {
+    position: relative;
+    width: 55px;
+    height: 75px;
+    image-rendering: pixelated;
+}
+
+/* STEVE HEAD */
+
+.steve-head {
+    position: absolute;
+    top: 0;
+    left: 11px;
+    width: 32px;
+    height: 30px;
+    background: #c99065;
+    border: 2px solid #795038;
+}
+
+.hair {
+    height: 8px;
+    width: 100%;
+    background: #49352b;
+}
+
+.eyes {
+    position: absolute;
+    top: 13px;
+    left: 5px;
+    width: 5px;
+    height: 5px;
+    background: white;
+    box-shadow: 15px 0 white;
+}
+
+.eyes::after {
+    content: "";
+    position: absolute;
+    top: 1px;
+    left: 2px;
+    width: 3px;
+    height: 3px;
+    background: #263c59;
+    box-shadow: 15px 0 #263c59;
+}
+
+.beard {
+    position: absolute;
+    bottom: 2px;
+    left: 8px;
+    width: 13px;
+    height: 6px;
+    background: #49352b;
+}
+
+/* STEVE BODY */
+
+.steve-body {
+    position: absolute;
+    top: 32px;
+    left: 12px;
+    width: 30px;
+    height: 25px;
+    background: #2875a8;
+}
+
+/* STEVE ARMS */
+
+.steve-arm {
+    position: absolute;
+    top: 32px;
+    width: 11px;
+    height: 25px;
+    background: #c99065;
+}
+
+.steve-arm.left {
+    left: 1px;
+}
+
+.steve-arm.right {
+    right: 1px;
+}
+
+/* STEVE LEGS */
+
+.steve-leg {
+    position: absolute;
+    top: 57px;
+    width: 13px;
+    height: 18px;
+    background: #303d70;
+}
+
+.steve-leg.left {
+    left: 12px;
+}
+
+.steve-leg.right {
+    right: 12px;
+}
+
+/* GROUND */
+
+.ground {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 48px;
+    z-index: 4;
+}
+
+.grass-layer {
+    height: 12px;
+    width: 100%;
+    background: #65a832;
+    border-top: 4px solid #91ce45;
+}
+
+.dirt-layer {
+    height: 36px;
+    width: 100%;
+    background-color: #98633c;
+    background-image:
+        linear-gradient(90deg, transparent 50%, #80502f 50%),
+        linear-gradient(#a8754c 50%, transparent 50%);
+    background-size: 30px 25px;
+}
+
+/* START BUTTON */
+
+#start-btn {
+    margin-top: 30px;
+    padding: 14px 35px;
+    background: #4b8d32;
+    color: white;
+    border: 4px solid #315d25;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #315d25;
+}
+
+#start-btn:hover {
+    background: #65a842;
+    transform: translateY(-2px);
+}
+
+#start-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #315d25;
+}
+
+/* INSTRUCTIONS */
+
+.instructions {
+    margin-top: 25px;
+    line-height: 1.8;
+    font-size: 13px;
+    color: #315b2c;
+}
+
+footer {
+    margin-top: 25px;
+    font-size: 11px;
+    color: #45634a;
+    letter-spacing: 2px;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .game-area {
+        height: 320px;
+    }
+
+    .game-info {
+        font-size: 13px;
+    }
+
+    .dino {
+        left: 40px;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+        letter-spacing: 2px;
+    }
+
+    .subtitle {
+        font-size: 12px;
+    }
+
+    .game-area {
+        height: 280px;
+        border-width: 4px;
+    }
+
+    .game-info {
+        left: 10px;
+        right: 10px;
+        font-size: 10px;
+    }
+
+    .game-message h2 {
+        font-size: 18px;
+    }
+
+    .game-message p {
+        font-size: 12px;
+    }
+
+    .dino {
+        left: 25px;
+    }
+
+    #start-btn {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+
+    .instructions {
+        font-size: 11px;
+    }
+}
+/* MINECRAFT ENEMIES */
+
+.obstacle {
+    position: absolute;
+    bottom: 48px;
+    width: 42px;
+    height: 58px;
+    z-index: 5;
+}
+
+.enemy-head {
+    width: 32px;
+    height: 28px;
+    margin: auto;
+    position: relative;
+}
+
+.enemy-body {
+    width: 30px;
+    height: 22px;
+    margin: auto;
+}
+
+.enemy-legs {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+}
+
+.enemy-legs span {
+    width: 12px;
+    height: 12px;
+}
+
+/* ZOMBIE */
+
+.zombie .enemy-head,
+.zombie .enemy-body {
+    background: #3a9e9b;
+}
+
+.zombie .enemy-legs span {
+    background: #155493;
+}
+
+.zombie .enemy-head::before {
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: white;
+    top: 10px;
+    left: 5px;
+    box-shadow: 16px 0 white;
+}
+
+.zombie .enemy-head::after {
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: #222;
+    top: 10px;
+    left: 5px;
+    box-shadow: 16px 0 #222;
+}
+
+/* CREEPER */
+
+.creeper .enemy-head {
+    background: #42a83c;
+}
+
+.creeper .enemy-body {
+    background: #369b35;
+}
+
+.creeper .enemy-legs span {
+    background: #27852d;
+}
+
+.creeper .enemy-head::before {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    background: #172c19;
+    top: 7px;
+    left: 5px;
+    box-shadow: 15px 0 #172c19;
+}
+
+.creeper .enemy-head::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 9px;
+    background: #172c19;
+    top: 16px;
+    left: 12px;
+}
